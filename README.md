@@ -167,6 +167,3 @@ The academic report is not included. Existing firmware comments and diagram labe
 
 </details>
 
-## License
-
-No project-level license was supplied. Add a license if you intend to grant others permission to reuse the project. Original third-party notices are retained with the STM32 HAL, CMSIS, and FreeRTOS source files.
