@@ -1,0 +1,22 @@
+# Keil µVision local settings and generated build files
+*.uvoptx
+*.uvguix*
+*.bak
+*.axf
+*.crf
+*.d
+*.hex
+*.iex
+*.lnp
+*.lst
+*.map
+*.o
+*.sct
+MDK-ARM/DoAn2/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
